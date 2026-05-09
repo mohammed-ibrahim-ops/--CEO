@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ETHAR — Tech Partner, Venture Builder, Strategic Consulting. Transforming companies into innovation-driven ventures." />
+  <title>ETHAR | إيثار — Innovation & Venture Building</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Futuristic loader -->
+  <div id="page-loader" class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__logo">
+        <span class="loader__ar">إيثار</span>
+        <span class="loader__en">ETHAR</span>
+      </div>
+      <div class="loader__bar"><span class="loader__progress"></span></div>
+      <p class="loader__hint">Initializing innovation layer…</p>
+    </div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <span class="scroll-progress__fill"></span>
+  </div>
+
+  <!-- Cursor glow (desktop) -->
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Floating ambient shapes -->
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__orb ambient__orb--1"></span>
+    <span class="ambient__orb ambient__orb--2"></span>
+    <span class="ambient__orb ambient__orb--3"></span>
+  </div>
+
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="nav__brand">
+        <span class="nav__brand-ar">إيثار</span>
+        <span class="nav__brand-en">ETHAR</span>
+      </a>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#venture">Venture</a></li>
+        <li><a href="#why">Why ETHAR</a></li>
+        <li><a href="#cases">Cases</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+      </ul>
+      <div class="nav__lang">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <span class="lang-sep">/</span>
+        <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">ع</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <canvas id="hero-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__grid"></div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow reveal" data-i18n="hero_eyebrow">Strategic Innovation Partner</p>
+        <h1 class="hero__title">
+          <span class="hero__title-ar reveal reveal--delay-1" dir="rtl">إيثار</span>
+          <span class="hero__title-en reveal reveal--delay-2">ETHAR</span>
+        </h1>
+        <p class="hero__tagline reveal reveal--delay-3" data-i18n="hero_tagline">Building the Future of Business Innovation</p>
+        <p class="hero__typing" aria-live="polite">
+          <span id="typing-text"></span><span class="hero__cursor" aria-hidden="true">|</span>
+        </p>
+        <p class="hero__desc reveal reveal--delay-4" data-i18n="hero_desc">
+          Tech partner + venture builder + consulting firm — transforming traditional operations into scalable, innovation-driven ventures.
+        </p>
+        <div class="hero__actions reveal reveal--delay-5">
+          <a href="#contact" class="btn btn--primary" data-i18n="cta_start">Start a conversation</a>
+          <a href="#venture" class="btn btn--ghost" data-i18n="cta_process">See our process</a>
+        </div>
+        <div class="hero__scroll">
+          <span class="hero__scroll-line"></span>
+          <span data-i18n="scroll">Scroll</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal">01 — About</span>
+          <h2 class="section__title reveal" data-i18n="about_title">Who we are</h2>
+          <p class="section__lead reveal" data-i18n="about_lead">
+            ETHAR is not a traditional software house. We fuse business intelligence, venture building, and digital transformation into one operating system for enterprise evolution.
+          </p>
+        </header>
+        <div class="about__grid">
+          <article class="glass-card about__card reveal">
+            <div class="about__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 data-i18n="about_c1_t">Hybrid DNA</h3>
+            <p data-i18n="about_c1_d">We combine boardroom strategy with product velocity — consulting depth meets startup execution.</p>
+          </article>
+          <article class="glass-card about__card reveal">
+            <div class="about__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3 data-i18n="about_c2_t">Deep operations</h3>
+            <p data-i18n="about_c2_d">We solve root causes in processes, data, and governance — not surface symptoms.</p>
+          </article>
+          <article class="glass-card about__card reveal">
+            <div class="about__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3 data-i18n="about_c3_t">Venture mindset</h3>
+            <p data-i18n="about_c3_d">From ERP to AI to new ventures — we build what scales inside and beyond the enterprise.</p>
+          </article>
+        </div>
+        <blockquote class="about__quote glass-card reveal">
+          <p dir="rtl" class="about__quote-ar">«تحويل الشركات من العمليات التقليدية إلى مشاريع مبتكرة قابلة للتوسع»</p>
+          <p class="about__quote-en" data-i18n="about_quote">“Transforming companies from traditional operations into scalable innovation-driven ventures.”</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal">02 — Services</span>
+          <h2 class="section__title reveal" data-i18n="services_title">Capabilities</h2>
+          <p class="section__lead reveal" data-i18n="services_lead">End-to-end stack for intelligence, platforms, automation, and venture creation.</p>
+        </header>
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__glow"></div>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M4 4h16v4H4zM4 10h10v10H4zM16 10h4v4h-4z"/></svg>
+            </span>
+            <h3 data-i18n="s1_t">Digital Transformation</h3>
+            <p data-i18n="s1_d">Operating models, platforms, and change programs engineered for measurable outcomes.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__glow"></div>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </span>
+            <h3 data-i18n="s2_t">ERP / CRM Systems</h3>
+            <p data-i18n="s2_d">Unified data, workflows, and customer intelligence across the enterprise stack.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__glow"></div>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+            </span>
+            <h3 data-i18n="s3_t">Business Intelligence</h3>
+            <p data-i18n="s3_d">Decision-grade analytics, KPI systems, and executive-ready insight layers.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__glow"></div>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg>
+            </span>
+            <h3 data-i18n="s4_t">Data Analytics</h3>
+            <p data-i18n="s4_d">Pipelines, warehouses, and visualization that turn noise into narrative.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__glow"></div>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M12 2a10 10 0 1010 10A10 10 0 0012 2zm0 18a8 8 0 118-8 8 8 0 01-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </span>
+            <h3 data-i18n="s5_t">AI Solutions</h3>
+            <p data-i18n="s5_d">Applied ML, copilots, and intelligent automation grounded in your domain.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__glow"></div>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.35 6.35a2 2 0 01-2.83 0L1 21M9 6l3 3"/></svg>
+            </span>
+            <h3 data-i18n="s6_t">Automation Systems</h3>
+            <p data-i18n="s6_d">Process orchestration and RPA where humans focus on judgment, machines on throughput.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__glow"></div>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </span>
+            <h3 data-i18n="s7_t">Venture Building</h3>
+            <p data-i18n="s7_d">Corporate startups from discovery to spin-out — venture studio rigor, enterprise assets.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__glow"></div>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></svg>
+            </span>
+            <h3 data-i18n="s8_t">Startup Consulting</h3>
+            <p data-i18n="s8_d">Product-market fit, GTM, and funding narratives for intrapreneurial teams.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__glow"></div>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            </span>
+            <h3 data-i18n="s9_t">Corporate Innovation</h3>
+            <p data-i18n="s9_d">Innovation systems, portfolios, and governance that compound learning.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENTURE TIMELINE -->
+    <section class="section venture" id="venture">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal">03 — Venture</span>
+          <h2 class="section__title reveal" data-i18n="venture_title">Corporate Venture Building</h2>
+          <p class="section__lead reveal" data-i18n="venture_lead">A disciplined journey from signal to scale — designed for enterprise constraints and startup speed.</p>
+        </header>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <div class="timeline__card glass-card">
+              <span class="timeline__step">01</span>
+              <h3 data-i18n="v1_t">Discover</h3>
+              <p data-i18n="v1_d">Market scans, internal audits, and opportunity mapping aligned to strategic bets.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <div class="timeline__card glass-card">
+              <span class="timeline__step">02</span>
+              <h3 data-i18n="v2_t">Design</h3>
+              <p data-i18n="v2_d">Business model, architecture, and venture thesis — prototype the future cheaply.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <div class="timeline__card glass-card">
+              <span class="timeline__step">03</span>
+              <h3 data-i18n="v3_t">Build</h3>
+              <p data-i18n="v3_d">Product squads, data foundations, and integrations with core systems.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <div class="timeline__card glass-card">
+              <span class="timeline__step">04</span>
+              <h3 data-i18n="v4_t">Launch</h3>
+              <p data-i18n="v4_d">Controlled rollout, pilots, and feedback loops with executive sponsorship.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <div class="timeline__card glass-card">
+              <span class="timeline__step">05</span>
+              <h3 data-i18n="v5_t">Scale</h3>
+              <p data-i18n="v5_d">Growth engines, funding pathways, and optional spin-out structures.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- WHY + STATS -->
+    <section class="section why" id="why">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal">04 — Edge</span>
+          <h2 class="section__title reveal" data-i18n="why_title">Why ETHAR</h2>
+          <p class="section__lead reveal" data-i18n="why_lead">We are built for leaders who want velocity without chaos — and depth without bureaucracy.</p>
+        </header>
+        <div class="why__grid">
+          <div class="why__points">
+            <article class="why__point reveal">
+              <h3 data-i18n="w1_t">Business + Technology</h3>
+              <p data-i18n="w1_d">One team speaks KPIs and Kubernetes — strategy and delivery never drift apart.</p>
+            </article>
+            <article class="why__point reveal">
+              <h3 data-i18n="w2_t">Venture partner, not vendor</h3>
+              <p data-i18n="w2_d">We co-own outcomes with you — not ticket throughput.</p>
+            </article>
+            <article class="why__point reveal">
+              <h3 data-i18n="w3_t">Deep problem solving</h3>
+              <p data-i18n="w3_d">Operating models, data truth, and incentives — fixed at the root.</p>
+            </article>
+            <article class="why__point reveal">
+              <h3 data-i18n="w4_t">Data-driven decisions</h3>
+              <p data-i18n="w4_d">Every initiative ships with measurable hypotheses and live dashboards.</p>
+            </article>
+            <article class="why__point reveal">
+              <h3 data-i18n="w5_t">Scalable innovation</h3>
+              <p data-i18n="w5_d">Systems that compound: platforms, ventures, and culture — not one-off projects.</p>
+            </article>
+          </div>
+          <div class="stats glass-card reveal">
+            <div class="stats__item">
+              <span class="stats__value" data-target="48">0</span>
+              <span class="stats__label" data-i18n="stat_projects">Projects</span>
+            </div>
+            <div class="stats__item">
+              <span class="stats__value" data-target="12">0</span>
+              <span class="stats__label" data-i18n="stat_startups">Startups</span>
+            </div>
+            <div class="stats__item">
+              <span class="stats__value" data-target="36">0</span>
+              <span class="stats__label" data-i18n="stat_clients">Clients</span>
+            </div>
+            <div class="stats__item">
+              <span class="stats__value" data-suffix="%" data-target="127">0</span>
+              <span class="stats__label" data-i18n="stat_growth">Growth YoY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section class="section cases" id="cases">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal">05 — Proof</span>
+          <h2 class="section__title reveal" data-i18n="cases_title">Case studies</h2>
+          <p class="section__lead reveal" data-i18n="cases_lead">Illustrative outcomes — representative of how we operate alongside ambitious enterprises.</p>
+        </header>
+        <div class="cases__grid">
+          <article class="case-card reveal">
+            <div class="case-card__visual case-card__visual--a" aria-hidden="true"></div>
+            <span class="case-card__tag">ERP</span>
+            <h3 data-i18n="case1_t">Unified ERP Transformation</h3>
+            <p data-i18n="case1_d">Consolidated finance and supply onto one cloud core — 34% faster close, single source of truth.</p>
+            <button type="button" class="case-card__btn" data-i18n="case_more">View narrative</button>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-card__visual case-card__visual--b" aria-hidden="true"></div>
+            <span class="case-card__tag">AI</span>
+            <h3 data-i18n="case2_t">Executive AI Command Center</h3>
+            <p data-i18n="case2_d">Real-time KPI mesh + NL queries for leadership — decisions in minutes, not weeks.</p>
+            <button type="button" class="case-card__btn" data-i18n="case_more">View narrative</button>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-card__visual case-card__visual--c" aria-hidden="true"></div>
+            <span class="case-card__tag">Venture</span>
+            <h3 data-i18n="case3_t">Spin-out from a Fortune 500</h3>
+            <p data-i18n="case3_d">0→1 B2B SaaS incubated inside the group — independent brand, shared infrastructure.</p>
+            <button type="button" class="case-card__btn" data-i18n="case_more">View narrative</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section team" id="team">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal">06 — People</span>
+          <h2 class="section__title reveal" data-i18n="team_title">Leadership</h2>
+          <p class="section__lead reveal" data-i18n="team_lead">Operators, builders, and strategists — one partnership bench.</p>
+        </header>
+        <div class="team__grid">
+          <article class="team-card reveal">
+            <div class="team-card__avatar" data-initial="K">K</div>
+            <h3>Khaled Al-Mansour</h3>
+            <p class="team-card__role" data-i18n="role_ceo">Chief Executive Officer</p>
+            <p class="team-card__bio" data-i18n="bio_ceo">Venture portfolios & enterprise transformation.</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-card__avatar" data-initial="S">S</div>
+            <h3>Sarah Haddad</h3>
+            <p class="team-card__role" data-i18n="role_strat">Business Strategist</p>
+            <p class="team-card__bio" data-i18n="bio_strat">Growth models & strategic bets.</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-card__avatar" data-initial="O">O</div>
+            <h3>Omar Farouk</h3>
+            <p class="team-card__role" data-i18n="role_data">Lead Data Analyst</p>
+            <p class="team-card__bio" data-i18n="bio_data">Measurement architecture & insight design.</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-card__avatar" data-initial="L">L</div>
+            <h3>Lina Rahman</h3>
+            <p class="team-card__role" data-i18n="role_eng">Principal Software Engineer</p>
+            <p class="team-card__bio" data-i18n="bio_eng">Platforms, integrations, and reliability.</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-card__avatar" data-initial="Y">Y</div>
+            <h3>Youssef Nasser</h3>
+            <p class="team-card__role" data-i18n="role_innov">Innovation Consultant</p>
+            <p class="team-card__bio" data-i18n="bio_innov">Innovation systems & venture design.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact__layout">
+        <header class="section__header section__header--left">
+          <span class="section__label reveal">07 — Contact</span>
+          <h2 class="section__title reveal" data-i18n="contact_title">Let’s architect what’s next</h2>
+          <p class="section__lead reveal" data-i18n="contact_lead">Tell us about your mandate — we respond within two business days.</p>
+          <div class="contact__channels reveal">
+            <a href="mailto:hello@ethar.tech" class="contact-link">
+              <span aria-hidden="true">✉</span> hello@ethar.tech
+            </a>
+            <a href="https://wa.me/966500000000" class="contact-link contact-link--whatsapp" target="_blank" rel="noopener noreferrer">
+              <span aria-hidden="true">⌁</span> WhatsApp
+            </a>
+            <a href="https://linkedin.com/company/ethar" class="contact-link" target="_blank" rel="noopener noreferrer">
+              <span aria-hidden="true">in</span> LinkedIn
+            </a>
+          </div>
+        </header>
+        <div class="contact__form-wrap glass-card reveal">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name" data-i18n="form_name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required minlength="2" placeholder="Your name" />
+              <span class="form-error" id="err-name"></span>
+            </div>
+            <div class="form-row">
+              <label for="email" data-i18n="form_email">Work email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@company.com" />
+              <span class="form-error" id="err-email"></span>
+            </div>
+            <div class="form-row">
+              <label for="company" data-i18n="form_company">Company</label>
+              <input type="text" id="company" name="company" autocomplete="organization" placeholder="Organization" />
+            </div>
+            <div class="form-row">
+              <label for="message" data-i18n="form_message">How can we help?</label>
+              <textarea id="message" name="message" rows="4" required minlength="10" placeholder="Brief context & goals"></textarea>
+              <span class="form-error" id="err-message"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" data-i18n="form_submit">Send message</button>
+            <p class="form-success" id="form-success" hidden data-i18n="form_success">Thank you — we’ll be in touch shortly.</p>
+          </form>
+        </div>
+        <div class="contact__map glass-card reveal" aria-label="Map placeholder">
+          <div class="map-placeholder">
+            <span data-i18n="map_label">Global HQ — map integration placeholder</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="footer__ar">إيثار</span>
+        <span class="footer__en">ETHAR</span>
+        <p class="footer__tagline" data-i18n="footer_tag">Next-generation innovation company.</p>
+      </div>
+      <div class="footer__domains">
+        <p class="footer__domains-title" data-i18n="domain_suggestions">Premium domain ideas</p>
+        <ul class="footer__domain-list">
+          <li>ethar.tech</li>
+          <li>etharventures.com</li>
+          <li>etharinnovation.com</li>
+          <li>etharx.io</li>
+          <li>etharlabs.com</li>
+          <li>etharstudio.ai</li>
+          <li>buildwithethar.com</li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <span data-i18n="footer_copy">© 2026 ETHAR. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" id="back-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
